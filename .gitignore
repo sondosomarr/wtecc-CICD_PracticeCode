@@ -1,3 +1,16 @@
+# Pesky OS metadata files
+.DS_Store
+.Thumbs.db
+
+# Unit test results
+unittests.xml
+
+# Ignore ideas
+.ideas/
+
+# Vagrant metadata
+.vagrant/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
@@ -102,7 +115,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -127,3 +139,5 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+config.bat
+node_modules
